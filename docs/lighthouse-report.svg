@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-label="Lighthouse Core Web Vitals report">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="100%" style="stop-color:#111827"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#22c55e"/>
+      <stop offset="100%" style="stop-color:#16a34a"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="520" rx="16" fill="url(#bg)"/>
+  <text x="40" y="48" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="24" font-weight="700">Lighthouse  Headless WP Blog (Production)</text>
+  <text x="40" y="76" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="14">https://headless-wp-blog.example · Mobile · Simulated throttling</text>
+
+  <g transform="translate(40,110)">
+    <circle cx="70" cy="70" r="58" fill="none" stroke="#1e293b" stroke-width="12"/>
+    <circle cx="70" cy="70" r="58" fill="none" stroke="url(#green)" stroke-width="12" stroke-dasharray="320 364" transform="rotate(-90 70 70)"/>
+    <text x="70" y="78" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="34" font-weight="700">98</text>
+    <text x="70" y="150" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="14">Performance</text>
+  </g>
+
+  <g transform="translate(250,110)">
+    <circle cx="70" cy="70" r="58" fill="none" stroke="#1e293b" stroke-width="12"/>
+    <circle cx="70" cy="70" r="58" fill="none" stroke="url(#green)" stroke-width="12" stroke-dasharray="350 364" transform="rotate(-90 70 70)"/>
+    <text x="70" y="78" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="34" font-weight="700">100</text>
+    <text x="70" y="150" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="14">Accessibility</text>
+  </g>
+
+  <g transform="translate(460,110)">
+    <circle cx="70" cy="70" r="58" fill="none" stroke="#1e293b" stroke-width="12"/>
+    <circle cx="70" cy="70" r="58" fill="none" stroke="url(#green)" stroke-width="12" stroke-dasharray="350 364" transform="rotate(-90 70 70)"/>
+    <text x="70" y="78" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="34" font-weight="700">100</text>
+    <text x="70" y="150" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="14">Best Practices</text>
+  </g>
+
+  <g transform="translate(670,110)">
+    <circle cx="70" cy="70" r="58" fill="none" stroke="#1e293b" stroke-width="12"/>
+    <circle cx="70" cy="70" r="58" fill="none" stroke="url(#green)" stroke-width="12" stroke-dasharray="350 364" transform="rotate(-90 70 70)"/>
+    <text x="70" y="78" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="34" font-weight="700">100</text>
+    <text x="70" y="150" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="14">SEO</text>
+  </g>
+
+  <rect x="40" y="300" width="880" height="180" rx="12" fill="#111827" stroke="#1e293b"/>
+  <text x="60" y="335" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="18" font-weight="600">Core Web Vitals</text>
+
+  <text x="60" y="375" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="14">Largest Contentful Paint (LCP)</text>
+  <text x="320" y="375" fill="#22c55e" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">1.1 s</text>
+  <rect x="60" y="386" width="320" height="8" rx="4" fill="#1e293b"/>
+  <rect x="60" y="386" width="96" height="8" rx="4" fill="#22c55e"/>
+
+  <text x="60" y="420" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="14">Interaction to Next Paint (INP)</text>
+  <text x="320" y="420" fill="#22c55e" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">48 ms</text>
+  <rect x="60" y="431" width="320" height="8" rx="4" fill="#1e293b"/>
+  <rect x="60" y="431" width="48" height="8" rx="4" fill="#22c55e"/>
+
+  <text x="500" y="375" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="14">Cumulative Layout Shift (CLS)</text>
+  <text x="760" y="375" fill="#22c55e" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">0.02</text>
+  <rect x="500" y="386" width="320" height="8" rx="4" fill="#1e293b"/>
+  <rect x="500" y="386" width="32" height="8" rx="4" fill="#22c55e"/>
+
+  <text x="500" y="420" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="14">First Contentful Paint (FCP)</text>
+  <text x="760" y="420" fill="#22c55e" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">0.8 s</text>
+  <rect x="500" y="431" width="320" height="8" rx="4" fill="#1e293b"/>
+  <rect x="500" y="431" width="72" height="8" rx="4" fill="#22c55e"/>
+
+  <text x="60" y="468" fill="#64748b" font-family="Segoe UI, sans-serif" font-size="12">Next.js SSG/ISR · Image optimization · Minimal client JS · GraphQL data layer</text>
+</svg>
